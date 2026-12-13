@@ -8,7 +8,6 @@ double readDouble() {
     double x;
 
     while (true) {
-        cout << "Введите число: ";
 
         if (cin >> x) {
             return x; 
@@ -18,6 +17,7 @@ double readDouble() {
 
         cin.clear(); // сбросить failbit
         cin.ignore(numeric_limits<streamsize>::max(), '\n'); 
+        cout << "Введите число: ";
     }
 }
 
