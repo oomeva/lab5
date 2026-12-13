@@ -42,7 +42,7 @@ int main(){
                 cout << a << " - " << b << " = " << subtract(a, b) << "\n";
                 break;
             case '*':
-                //cout << a << " * " << b << " = " << multiply(a, b) << "\n";
+                cout << a << " * " << b << " = " << multiply(a, b) << "\n";
                 break;
         }
     }
