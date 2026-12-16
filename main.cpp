@@ -44,6 +44,9 @@ int main(){
             case '*':
                 //cout << a << " * " << b << " = " << multiply(a, b) << "\n";
                 break;
+	    case '/':
+                cout << a << " / " << b << " = " << divide(a, b) << "\n";
+                break;
         }
     }
 }
