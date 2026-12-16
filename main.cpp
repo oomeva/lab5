@@ -8,7 +8,6 @@ double readDouble() {
     double x;
 
     while (true) {
-        cout << "Введите число: ";
 
         if (cin >> x) {
             return x; 
@@ -18,6 +17,7 @@ double readDouble() {
 
         cin.clear(); // сбросить failbit
         cin.ignore(numeric_limits<streamsize>::max(), '\n'); 
+        cout << "Введите число: ";
     }
 }
 
@@ -42,7 +42,7 @@ int main(){
                 cout << a << " - " << b << " = " << subtract(a, b) << "\n";
                 break;
             case '*':
-                //cout << a << " * " << b << " = " << multiply(a, b) << "\n";
+                cout << a << " * " << b << " = " << multiply(a, b) << "\n";
                 break;
 	    case '/':
                 cout << a << " / " << b << " = " << divide(a, b) << "\n";
